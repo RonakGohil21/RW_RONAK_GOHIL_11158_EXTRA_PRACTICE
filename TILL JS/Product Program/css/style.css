@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #EEAECA;
+    background: #2A7B9B;
+background: linear-gradient(90deg, rgb(134, 202, 230) 0%, rgb(135, 231, 175) 50%, rgb(239, 231, 158) 100%);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.head{
+border: 2px solid;
+ width: 97%;
+ background-image: url(../images/bg.jpg);
+ height: 250;
+ background-size: cover;
+ background-position: left;
+ padding: 50px;
+ margin: 10px;
+
+}
+
+.inputtype{
+    width: 25%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+span {
+    color: red;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin: 5px;
+}
+
+.nav {
+    width: 100%;
+}
+
+.itm-cnt {
+    display: inline-block;
+}
+
+#nav-btn {
+    margin-left: 65%;
+}
+
+.sort img {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.sort {
+    margin-left: 15px;
+    padding: 5px 15px;
+}
+
+.item {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    padding: 10px 20px;
+    width: 250px;
+    display: inline-block;
+    box-sizing: border-box;
+}
+
+.item-containers {
+    margin-top: 30px;
+}
+
+.item img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.sale {
+    background-color: red;
+    font-weight: bold;
+    color: white;
+    padding: 2px 5px;
+    border: 1px solid black;
+    border-radius: 3px;
+
+}
+
+.Discount {
+    background-color: green;
+    font-weight: bold;
+    color: white;
+    padding: 2px 5px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+.itm-bottom {
+    width: 20px;
+}
+
+.item p i {
+    color: orange;
+}
+
+.ctgry {
+    text-transform: uppercase;
+    color: gray;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+del {
+    color: red;
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+.item-price {
+    display: inline-block;
+}
+
+.add-btn {
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-left: 35px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.pt-20 {
+    padding-top: 50px;
+}
+
+.pt-25 {
+    padding-top: 25px;
+}
